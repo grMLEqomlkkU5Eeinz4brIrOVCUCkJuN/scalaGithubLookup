@@ -1,0 +1,21 @@
+case class GithubUserSchema (
+                            login: String,
+                            id: Long,
+                            avatar_url: String,
+                            url: String,
+                            html_url: String,
+                            `type`: String,
+                            name: Option[String],
+                            company: Option[String],
+                            blog: String,
+                            location: Option[String],
+                            email: Option[String],
+                            hireable: Option[Boolean],
+                            bio: Option[String],
+                            public_repos: Int,
+                            public_gists: Int,
+                            followers: Int,
+                            following: Int,
+                            created_at: String,
+                            updated_at: String
+                            )
